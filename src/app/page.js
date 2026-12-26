@@ -5,6 +5,8 @@ import News from "../models/News";
 import { Category } from "../models/Category";
 import NewsSearch from "../components/NewsSearch";
 import NewsSlider from "../components/NewsSlider";
+// Always retrieve fresh news from MongoDB
+export const dynamic = "force-dynamic";
 
 function formatDate(date) {
   if (!date) return "";
